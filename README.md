@@ -189,8 +189,8 @@ LLM 助手为 Bring-Your-Own-Key：**API 密钥仅存于你的浏览器 localSto
 - 🎬 字幕/视频 — B站字幕一键提取（零 Key 取官方字幕）：[点此访问](https://github.com/huanweide/bili-subtitle-universal)
 - 📺 实时字幕 — 直播/会议实时字幕：[点此访问](https://github.com/huanweide/live-subtitle)
 - ✂️ 视频摘要 — 长视频一键总结：[点此访问](https://github.com/huanweide/video-brief)
-- 🖥️ 总览 — 作者全部开源项目集散：[点此访问](https://github.com/huanweide/family-showcase)
-- 🩺 代码健康 — 零依赖多轴静态体检：[点此访问](https://github.com/huanweide/doctors)
+- 🖥️ 总览 — 作者全部开源项目集散：[点此访问](https://github.com/huanweide/huanweide)
+- 🩺 代码健康 — 零依赖多轴静态体检：[点此访问](https://github.com/huanweide/codepulse)
 
 ## 许可证
 
@@ -202,7 +202,7 @@ LLM 助手为 Bring-Your-Own-Key：**API 密钥仅存于你的浏览器 localSto
 ## 🧰 更多开源工具（by huanweide）
 
 - 🎬 字幕 / 视频：[bili-subtitle-universal](https://github.com/huanweide/bili-subtitle-universal) · [live-subtitle](https://github.com/huanweide/live-subtitle) · [zhihuishu-helper](https://github.com/huanweide/zhihuishu-helper) · [video-brief](https://github.com/huanweide/video-brief)
-- 🩺 代码健康全家桶（18 轴零依赖 CLI）：[family-showcase](https://github.com/huanweide/family-showcase)
+- 🩺 代码健康全家桶（18 轴零依赖 CLI）：[family-showcase](https://github.com/huanweide/huanweide)
 - 🔧 命令行利器：[idiot-index](https://github.com/huanweide/idiot-index) · [recall-cli](https://github.com/huanweide/recall-cli) · [forge-safeguard](https://github.com/huanweide/forge-safeguard-20260812)
 - 🖥️ 桌面 / 资讯：[floatsnip](https://github.com/huanweide/floatsnip) · [tech-news-hub](https://github.com/huanweide/tech-news-hub)
 - 📦 全部仓库：<https://github.com/huanweide?tab=repositories>
